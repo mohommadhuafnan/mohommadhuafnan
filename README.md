@@ -1,201 +1,112 @@
-
-<!-- PROFILE BANNER -->
-
+<!-- GitHub profile README: mohommadhuafnan/mohommadhuafnan -->
 <div align="center">
-  <img src="./Github%20Banner.png" width="100%" alt="Mohommadhu Afnan Banner"/>
-</div>
-
-<h1 align="center">Mohommadhu Afnan</h1>
-
-<h3 align="center">
-  Software Developer · Full-Stack Engineer · AI & Blockchain Enthusiast
-</h3>
-
-<p align="center">
-  Engineering intelligent solutions for real-world challenges.
-</p>
-
-<div align="center">
-
-  <a href="https://linkedin.com/in/mohommadhu-afnan">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:mohommadhuafnan756@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://github.com/mohommadhuafnan">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-
+  <img src="./Github%20Banner.png" alt="Mohommadhu Afnan" width="100%" />
+  <h1>Mohommadhu Afnan</h1>
+  <p><strong>Software Developer · Full-Stack Development · AI & Blockchain</strong></p>
+  <p>Building intelligent software for real-world problems.</p>
+  <a href="https://linkedin.com/in/mohommadhu-afnan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mohommadhuafnan756@gmail.com"><img src="https://img.shields.io/badge/Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/mohommadhuafnan?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
+  <p><sub>Final-year ICT undergraduate · South Eastern University of Sri Lanka · Sri Lanka</sub></p>
 </div>
 
 ---
 
-## 01 — About Me
+## About
 
-I'm a final-year Information and Communication Technology undergraduate at the **South Eastern University of Sri Lanka**, passionate about building intelligent, scalable, and user-centric software solutions.
+I develop software at the intersection of **full-stack engineering, artificial intelligence and decentralized technology**. My interests include multi-agent systems, backend architecture, user experience and practical applications of emerging technologies.
 
-My work focuses on combining modern software engineering, artificial intelligence, and emerging technologies to solve meaningful real-world problems.
+Through academic projects, hackathons and client work, I enjoy turning complex problems into usable software, working with teams and learning through implementation.
 
-- **Artificial Intelligence:** AI agents, machine learning and intelligent automation.
-- **Full-Stack Development:** Scalable applications, REST APIs and responsive interfaces.
-- **Blockchain & Web3:** Decentralized systems and digital trust solutions.
-- **Software Architecture:** Reliable, modular and maintainable applications.
-- **UI/UX Design:** Intuitive and user-centered digital experiences.
+## Project portfolio
 
-> Transforming ideas into technology that creates meaningful impact.
+A selection of my individual and collaborative work, organized by the problems and technologies involved.
 
----
+### 01 / Artificial intelligence & agentic systems
 
-## 02 — Featured Projects
+| Project | Engineering focus | Explore |
+| :--- | :--- | :--- |
+| **SAFE-HIRE** | Multilingual, multi-agent job scam detection and risk analysis; FastAPI, MongoDB, machine learning | [Code](https://github.com/mohommadhuafnan/safe-hire) · [Demo](https://safe-hire-ten.vercel.app/) |
+| **AgriMind AI** | WhatsApp-based agricultural assistant; Gemini, webhook processing and AI integration | [Code](https://github.com/mohommadhuafnan/AgriMind-AI) |
+| **FoodRescue AI** | AI-assisted food redistribution and coordination; IDEALIZE 2026 team project | — |
+| **Agent Kernel** | AI agent development and experimentation | — |
 
-### SEYVIXA TrustOS
+### 02 / Blockchain & decentralized systems
 
-**Blockchain · Web3 · Digital Trust**
+| Project | Engineering focus | Explore |
+| :--- | :--- | :--- |
+| **SEYVIXA TrustOS** | Blockchain-based digital trust; CoinCeylon UniHack 2026 team project | [Code](https://github.com/CoinCeylon/SEYVIXA) · [Website](https://seyvixa-landing.onrender.com/) |
 
-A blockchain-based platform exploring digital trust and decentralized solutions.
+### 03 / Full-stack platforms & enterprise applications
 
-[Source Code](https://github.com/CoinCeylon/SEYVIXA) · [Project Website](https://seyvixa-landing.onrender.com/)
+| Project | Engineering focus | Explore |
+| :--- | :--- | :--- |
+| **SEUconnect** | University management; role-based access, academic workflows, results processing and AI integration | [Code](https://github.com/BinMushan/SEUconnect) · [Demo](https://seuconnect-front.onrender.com/) |
+| **SmartStay** | Accommodation management system | — |
 
-### SAFE-HIRE
+### 04 / E-commerce & digital experiences
 
-**Artificial Intelligence · Machine Learning · Cybersecurity**
+| Project | Engineering focus | Explore |
+| :--- | :--- | :--- |
+| **MobileHub** | Mobile accessories e-commerce platform | — |
+| **Electromart** | Collaborative e-commerce project | — |
+| **Zan Storytellers** | Client portfolio website built with Next.js | — |
 
-An intelligent multi-agent system designed to detect fraudulent job postings and protect job seekers through multilingual risk analysis.
+<details>
+<summary><strong>More repositories &amp; experiments</strong></summary>
+<br />
 
-[Source Code](https://github.com/mohommadhuafnan/safe-hire) · [Live Demo](https://safe-hire-ten.vercel.app/)
+| Repository | Repository | Repository |
+| :--- | :--- | :--- |
+| [HASHCORE-2026](https://github.com/mohommadhuafnan/HASHCORE-2026) | [MEDIBRIDGE-LK](https://github.com/mohommadhuafnan/MEDIBRIDGE-LK) | [UNIcon](https://github.com/mohommadhuafnan/UNIcon) |
+| [Jarvis](https://github.com/mohommadhuafnan/Jarvis) | [CareSync](https://github.com/mohommadhuafnan/CareSync) | [Arowwai Fashion Store](https://github.com/mohommadhuafnan/Arowwai-Fashion-Store) |
+| [Branded Shoes Hub](https://github.com/mohommadhuafnan/branded_shoes_hub) | [Zoom](https://github.com/mohommadhuafnan/Zoom) | [image95](https://github.com/mohommadhuafnan/image95) |
 
-### SEUconnect
+[Explore all my repositories →](https://github.com/mohommadhuafnan?tab=repositories)
 
-**Full-Stack Development · Education · AI**
+</details>
 
-An integrated university management platform designed to streamline academic workflows, student services and institutional operations.
+## Engineering toolkit
 
-[Source Code](https://github.com/BinMushan/SEUconnect) · [Live Demo](https://seuconnect-front.onrender.com/)
-
-### AgriMind AI
-
-**Artificial Intelligence · WhatsApp API · Agriculture**
-
-An AI-powered agricultural assistant that helps farmers access relevant agricultural information through WhatsApp.
-
-[Source Code](https://github.com/mohommadhuafnan/AgriMind-AI)
-
-### Zan Storytellers
-
-**Client Project · Next.js · Web Development**
-
-A modern digital portfolio developed for a creative storytelling business based in Qatar.
-
-[Source Code](https://github.com/mohommadhuafnan/Zanstoryteller)
-
-### Additional Projects
-
-| Project | Description |
-|---------|-------------|
-| SmartStay | Smart accommodation management system |
-| MobileHub | Mobile accessories e-commerce platform |
-| Agent Kernel | AI agent development project |
-
----
-
-## 03 — Technical Arsenal
-
-### Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,c,cpp,cs,php" alt="Programming Languages"/>
-</p>
-
-### Frontend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap" alt="Frontend Development"/>
-</p>
-
-### Backend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" alt="Backend Development"/>
-</p>
-
-### Databases & Cloud Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase,aws" alt="Databases and Cloud"/>
-</p>
-
-### Development Tools & Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,arduino" alt="Development Tools"/>
-</p>
-
-### Areas of Interest
-
-- Artificial Intelligence & Machine Learning
-- Multi-Agent AI Systems
-- Blockchain & Decentralized Applications
-- Cloud Computing & Distributed Systems
-- Software Architecture
-- UI/UX Design
-
----
-
-## 04 — Achievements & Recognition
-
-| Event | Achievement |
-|-------|-------------|
-| IDEALIZE 2026 | Top 8 Grand Finalist — Team T4D |
-| IDEALIZE 2026 | Merit Award — LKR 20,000 |
-| CoinCeylon UniHack 2026 | Participant — Team AgniX |
-| Kegalle Undergraduate Society | President — Student Leadership |
-
----
-
-## 05 — GitHub Analytics
+| Area | Technologies |
+| :--- | :--- |
+| Languages | Python, JavaScript, Java, C, C++, C#, PHP |
+| Frontend | React, Next.js, React Native, Tailwind CSS, HTML, CSS, Bootstrap |
+| Backend | Node.js, Express, FastAPI, REST APIs |
+| Data | MongoDB, MySQL, PostgreSQL, Firebase |
+| AI & integration | Gemini, machine learning, multi-agent systems, WhatsApp Cloud API |
+| Infrastructure & tools | Git, GitHub, Linux, Docker, AWS, Arduino |
 
 <div align="center">
-
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=mohommadhuafnan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
-
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohommadhuafnan&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
-
+  <img src="https://skillicons.dev/icons?i=python,js,java,react,nextjs,nodejs,fastapi,mongodb,postgres,docker,git,aws&perline=12" alt="Selected engineering tools" />
 </div>
 
+## Recognition & leadership
+
+| Year | Milestone |
+| :--- | :--- |
+| 2026 | **IDEALIZE — Top 8 Grand Finalist**, Team T4D; Merit Award (LKR 20,000) |
+| 2026 | **CoinCeylon UniHack — Participant**, Team AgniX |
+| 2026 | **Kegalle Undergraduate Society — President** |
+
+## Development activity
+
 <div align="center">
-
-  <img width="75%" src="https://streak-stats.demolab.com/?user=mohommadhuafnan&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
+  <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohommadhuafnan&theme=github-compact&hide_border=true" alt="GitHub contribution activity" />
 </div>
 
-### Contribution Activity
-
+<details>
+<summary>Additional GitHub statistics</summary>
+<br />
 <div align="center">
-
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohommadhuafnan&theme=tokyo-night&hide_border=true" alt="Contribution Activity"/>
-
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=mohommadhuafnan&show_icons=true&hide_border=true&theme=transparent" alt="GitHub statistics" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohommadhuafnan&layout=compact&hide_border=true&theme=transparent" alt="Repository language distribution" />
 </div>
+</details>
 
 ---
 
-## 06 — Let's Connect
-
-I'm interested in collaborating on innovative software projects, AI-powered applications, blockchain solutions and meaningful open-source contributions.
-
-- **Email:** [mohommadhuafnan756@gmail.com](mailto:mohommadhuafnan756@gmail.com)
-- **LinkedIn:** [Mohommadhu Afnan](https://linkedin.com/in/mohommadhu-afnan)
-- **GitHub:** [@mohommadhuafnan](https://github.com/mohommadhuafnan)
-- **Location:** Sri Lanka
-
----
-
 <div align="center">
-
-  <h3>Design with Purpose. Develop with Passion.</h3>
-
-  <p>Always learning. Always building. Always evolving.</p>
-
-  <img src="https://komarev.com/ghpvc/?username=mohommadhuafnan&style=flat-square&color=0e75b6&label=PROFILE+VIEWS" alt="Profile Views"/>
-
+  <strong>Interested in meaningful projects, collaboration and software engineering opportunities.</strong>
+  <p><a href="mailto:mohommadhuafnan756@gmail.com">Get in touch</a> · <a href="https://linkedin.com/in/mohommadhu-afnan">Connect on LinkedIn</a> · <a href="https://github.com/mohommadhuafnan?tab=repositories">Explore my work</a></p>
 </div>
