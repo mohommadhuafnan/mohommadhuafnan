@@ -1,125 +1,201 @@
-![logo](https://github.com/mohommadhuafnan/mohommadhuafnan/blob/main/Github%20Banner.png)
 
-<h1 align="center">Hi 👋, I'm Mohommadhu Afnan</h1>
-<h3 align="center">Software Developer | Full-Stack Developer | UI/UX Designer</h3>
+<!-- PROFILE BANNER -->
+
+<div align="center">
+  <img src="./Github%20Banner.png" width="100%" alt="Mohommadhu Afnan Banner"/>
+</div>
+
+<h1 align="center">Mohommadhu Afnan</h1>
+
+<h3 align="center">
+  Software Developer · Full-Stack Engineer · AI & Blockchain Enthusiast
+</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mohommadhuafnan&label=Profile%20Views&color=0e75b6&style=flat" alt="mohommadhuafnan" />
+  Engineering intelligent solutions for real-world challenges.
 </p>
 
-<img align="right" alt="Coding" width="400" src="https://camo.githubusercontent.com/62cf3b1249cb16e770ea25bb3e7a12925f50065e8aa4bd0b26e805b2a10b7689/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313336302f302a37513379765349765f7430696f4a2d5a2e676966">
+<div align="center">
 
-* 🔭 I’m currently working on **AgriMind AI, SmartStay, SafeHire, and MobileHub**
+  <a href="https://linkedin.com/in/mohommadhu-afnan">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:mohommadhuafnan756@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://github.com/mohommadhuafnan">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
 
-* 🌱 I’m currently learning **AI Engineering, Full-Stack Development, and modern software architecture**
+</div>
 
-* 👯 I’m looking to collaborate on **AI-powered applications, full-stack web projects, and open-source projects**
+---
 
-* 🤝 I’m looking for help with **AI integration, scalable application development, UI/UX improvement, and software engineering best practices**
+## 01 — About Me
 
-* 💬 Ask me about **React, Node.js, Java, JavaScript, REST APIs, MongoDB, UI/UX, and AI Projects**
+I'm a final-year Information and Communication Technology undergraduate at the **South Eastern University of Sri Lanka**, passionate about building intelligent, scalable, and user-centric software solutions.
 
-* 📫 How to reach me **[mohommadhuafnan756@gmail.com](mailto:mohommadhuafnan756@gmail.com)**
+My work focuses on combining modern software engineering, artificial intelligence, and emerging technologies to solve meaningful real-world problems.
 
-* 📄 Know about my experiences **Full-Stack Development • Web Development • UI/UX Design • AI Applications • REST API Development • Client Projects • Hackathons**
+- **Artificial Intelligence:** AI agents, machine learning and intelligent automation.
+- **Full-Stack Development:** Scalable applications, REST APIs and responsive interfaces.
+- **Blockchain & Web3:** Decentralized systems and digital trust solutions.
+- **Software Architecture:** Reliable, modular and maintainable applications.
+- **UI/UX Design:** Intuitive and user-centered digital experiences.
 
-* ⚡ Fun fact **I turn ideas into projects — and learn something new with every build. 🚀**
+> Transforming ideas into technology that creates meaningful impact.
 
-<h3 align="left">🚀 Featured Projects</h3>
+---
 
-* 🚜 **AgriMind AI** — AI-powered farming assistant for Sri Lankan farmers
-* 🏠 **SmartStay** — Smart accommodation management system
-* 🧑‍💼 **SafeHire** — AI-assisted recruitment platform
-* 🛒 **MobileHub** — Full-stack mobile accessories e-commerce platform
-* 🤖 **Agent Kernel** — AI agent development project
+## 02 — Featured Projects
 
-<h3 align="left">🌐 Connect with me</h3>
+### SEYVIXA TrustOS
 
-<p align="left">
-<a href="https://linkedin.com/in/mohommadhu-afnan" target="_blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-</a>
-</p>
+**Blockchain · Web3 · Digital Trust**
 
-<h3 align="left">🛠️ Languages and Tools</h3>
+A blockchain-based platform exploring digital trust and decentralized solutions.
 
-<p align="left">
-<a href="https://www.arduino.cc/" target="_blank">
-<img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="Arduino" width="40" height="40"/>
-</a>
-<a href="https://aws.amazon.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40" height="40"/>
-</a>
-<a href="https://getbootstrap.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="Bootstrap" width="40" height="40"/>
-</a>
-<a href="https://www.cprogramming.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40"/>
-</a>
-<a href="https://www.w3schools.com/cpp/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
-</a>
-<a href="https://www.w3schools.com/cs/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="40" height="40"/>
-</a>
-<a href="https://www.w3.org/Style/CSS/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/>
-</a>
-<a href="https://www.docker.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="40" height="40"/>
-</a>
-<a href="https://expressjs.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="Express.js" width="40" height="40"/>
-</a>
-<a href="https://firebase.google.com/" target="_blank">
-<img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="Firebase" width="40" height="40"/>
-</a>
-<a href="https://git-scm.com/" target="_blank">
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/>
-</a>
-<a href="https://www.w3.org/html/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/>
-</a>
-<a href="https://www.java.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/>
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
-</a>
-<a href="https://www.linux.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
-</a>
-<a href="https://www.mongodb.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="40" height="40"/>
-</a>
-<a href="https://www.mysql.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40"/>
-</a>
-<a href="https://nodejs.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="40" height="40"/>
-</a>
-<a href="https://www.php.net/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="40" height="40"/>
-</a>
-<a href="https://www.postgresql.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="40" height="40"/>
-</a>
-<a href="https://www.python.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-</a>
-<a href="https://react.dev/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40"/>
-</a>
-<a href="https://reactnative.dev/" target="_blank">
-<img src="https://reactnative.dev/img/header_logo.svg" alt="React Native" width="40" height="40"/>
-</a>
-<a href="https://tailwindcss.com/" target="_blank">
-<img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" height="40"/>
-</a>
-</p>
+[Source Code](https://github.com/CoinCeylon/SEYVIXA) · [Project Website](https://seyvixa-landing.onrender.com/)
 
-<h3 align="left">📊 GitHub Statistics</h3>
+### SAFE-HIRE
+
+**Artificial Intelligence · Machine Learning · Cybersecurity**
+
+An intelligent multi-agent system designed to detect fraudulent job postings and protect job seekers through multilingual risk analysis.
+
+[Source Code](https://github.com/mohommadhuafnan/safe-hire) · [Live Demo](https://safe-hire-ten.vercel.app/)
+
+### SEUconnect
+
+**Full-Stack Development · Education · AI**
+
+An integrated university management platform designed to streamline academic workflows, student services and institutional operations.
+
+[Source Code](https://github.com/BinMushan/SEUconnect) · [Live Demo](https://seuconnect-front.onrender.com/)
+
+### AgriMind AI
+
+**Artificial Intelligence · WhatsApp API · Agriculture**
+
+An AI-powered agricultural assistant that helps farmers access relevant agricultural information through WhatsApp.
+
+[Source Code](https://github.com/mohommadhuafnan/AgriMind-AI)
+
+### Zan Storytellers
+
+**Client Project · Next.js · Web Development**
+
+A modern digital portfolio developed for a creative storytelling business based in Qatar.
+
+[Source Code](https://github.com/mohommadhuafnan/Zanstoryteller)
+
+### Additional Projects
+
+| Project | Description |
+|---------|-------------|
+| SmartStay | Smart accommodation management system |
+| MobileHub | Mobile accessories e-commerce platform |
+| Agent Kernel | AI agent development project |
+
+---
+
+## 03 — Technical Arsenal
+
+### Programming Languages
 
 <p>
-<img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mohommadhuafnan" alt="GitHub Streak" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,c,cpp,cs,php" alt="Programming Languages"/>
 </p>
+
+### Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap" alt="Frontend Development"/>
+</p>
+
+### Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" alt="Backend Development"/>
+</p>
+
+### Databases & Cloud Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase,aws" alt="Databases and Cloud"/>
+</p>
+
+### Development Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,arduino" alt="Development Tools"/>
+</p>
+
+### Areas of Interest
+
+- Artificial Intelligence & Machine Learning
+- Multi-Agent AI Systems
+- Blockchain & Decentralized Applications
+- Cloud Computing & Distributed Systems
+- Software Architecture
+- UI/UX Design
+
+---
+
+## 04 — Achievements & Recognition
+
+| Event | Achievement |
+|-------|-------------|
+| IDEALIZE 2026 | Top 8 Grand Finalist — Team T4D |
+| IDEALIZE 2026 | Merit Award — LKR 20,000 |
+| CoinCeylon UniHack 2026 | Participant — Team AgniX |
+| Kegalle Undergraduate Society | President — Student Leadership |
+
+---
+
+## 05 — GitHub Analytics
+
+<div align="center">
+
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=mohommadhuafnan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
+
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohommadhuafnan&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+
+</div>
+
+<div align="center">
+
+  <img width="75%" src="https://streak-stats.demolab.com/?user=mohommadhuafnan&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+</div>
+
+### Contribution Activity
+
+<div align="center">
+
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohommadhuafnan&theme=tokyo-night&hide_border=true" alt="Contribution Activity"/>
+
+</div>
+
+---
+
+## 06 — Let's Connect
+
+I'm interested in collaborating on innovative software projects, AI-powered applications, blockchain solutions and meaningful open-source contributions.
+
+- **Email:** [mohommadhuafnan756@gmail.com](mailto:mohommadhuafnan756@gmail.com)
+- **LinkedIn:** [Mohommadhu Afnan](https://linkedin.com/in/mohommadhu-afnan)
+- **GitHub:** [@mohommadhuafnan](https://github.com/mohommadhuafnan)
+- **Location:** Sri Lanka
+
+---
+
+<div align="center">
+
+  <h3>Design with Purpose. Develop with Passion.</h3>
+
+  <p>Always learning. Always building. Always evolving.</p>
+
+  <img src="https://komarev.com/ghpvc/?username=mohommadhuafnan&style=flat-square&color=0e75b6&label=PROFILE+VIEWS" alt="Profile Views"/>
+
+</div>
